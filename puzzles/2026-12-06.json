@@ -1,0 +1,330 @@
+{
+  "number": 113,
+  "difficulty": "Expert",
+  "targetMinutes": "~5 (provisional)",
+  "groups": [
+    [
+      {
+        "id": "k11a",
+        "color": "black",
+        "value": 11
+      },
+      {
+        "id": "k10a",
+        "color": "black",
+        "value": 10
+      },
+      {
+        "id": "k9a",
+        "color": "black",
+        "value": 9
+      },
+      {
+        "id": "k8a",
+        "color": "black",
+        "value": 8
+      },
+      {
+        "id": "k7a",
+        "color": "black",
+        "value": 7
+      }
+    ],
+    [
+      {
+        "id": "y10a",
+        "color": "yellow",
+        "value": 10
+      },
+      {
+        "id": "y9a",
+        "color": "yellow",
+        "value": 9
+      },
+      {
+        "id": "y8a",
+        "color": "yellow",
+        "value": 8
+      },
+      {
+        "id": "y7a",
+        "color": "yellow",
+        "value": 7
+      },
+      {
+        "id": "y6a",
+        "color": "yellow",
+        "value": 6
+      }
+    ],
+    [
+      {
+        "id": "b8a",
+        "color": "blue",
+        "value": 8
+      },
+      {
+        "id": "b7a",
+        "color": "blue",
+        "value": 7
+      },
+      {
+        "id": "b6a",
+        "color": "blue",
+        "value": 6
+      },
+      {
+        "id": "b5a",
+        "color": "blue",
+        "value": 5
+      },
+      {
+        "id": "b4a",
+        "color": "blue",
+        "value": 4
+      },
+      {
+        "id": "b3a",
+        "color": "blue",
+        "value": 3
+      }
+    ],
+    [
+      {
+        "id": "r6a",
+        "color": "red",
+        "value": 6
+      },
+      {
+        "id": "r5a",
+        "color": "red",
+        "value": 5
+      },
+      {
+        "id": "r4a",
+        "color": "red",
+        "value": 4
+      },
+      {
+        "id": "r3a",
+        "color": "red",
+        "value": 3
+      },
+      {
+        "id": "r2a",
+        "color": "red",
+        "value": 2
+      }
+    ],
+    [
+      {
+        "id": "y11a",
+        "color": "yellow",
+        "value": 11
+      },
+      {
+        "id": "b11a",
+        "color": "blue",
+        "value": 11
+      },
+      {
+        "id": "r11a",
+        "color": "red",
+        "value": 11
+      }
+    ],
+    [
+      {
+        "id": "k6a",
+        "color": "black",
+        "value": 6
+      },
+      {
+        "id": "b6b",
+        "color": "blue",
+        "value": 6
+      },
+      {
+        "id": "r6b",
+        "color": "red",
+        "value": 6
+      }
+    ],
+    [
+      {
+        "id": "k2a",
+        "color": "black",
+        "value": 2
+      },
+      {
+        "id": "y2a",
+        "color": "yellow",
+        "value": 2
+      },
+      {
+        "id": "b2a",
+        "color": "blue",
+        "value": 2
+      }
+    ],
+    [
+      {
+        "id": "k1a",
+        "color": "black",
+        "value": 1
+      },
+      {
+        "id": "y1a",
+        "color": "yellow",
+        "value": 1
+      },
+      {
+        "id": "j1",
+        "joker": true
+      }
+    ]
+  ],
+  "rack": [
+    {
+      "id": "r1a",
+      "color": "red",
+      "value": 1
+    },
+    {
+      "id": "y3a",
+      "color": "yellow",
+      "value": 3
+    },
+    {
+      "id": "k3a",
+      "color": "black",
+      "value": 3
+    }
+  ],
+  "solution": [
+    [
+      "k1a",
+      "k2a",
+      "k3a"
+    ],
+    [
+      "y1a",
+      "y2a",
+      "y3a"
+    ],
+    [
+      "b11a",
+      "j1",
+      "r11a"
+    ],
+    [
+      "k10a",
+      "k11a",
+      "k7a",
+      "k8a",
+      "k9a"
+    ],
+    [
+      "y10a",
+      "y11a",
+      "y9a"
+    ],
+    [
+      "y6a",
+      "y7a",
+      "y8a"
+    ],
+    [
+      "b6b",
+      "k6a",
+      "r6b"
+    ],
+    [
+      "r4a",
+      "r5a",
+      "r6a"
+    ],
+    [
+      "r1a",
+      "r2a",
+      "r3a"
+    ],
+    [
+      "b6a",
+      "b7a",
+      "b8a"
+    ],
+    [
+      "b2a",
+      "b3a",
+      "b4a",
+      "b5a"
+    ]
+  ],
+  "visualHints": [
+    {
+      "type": "split",
+      "afterTileId": "k10a",
+      "label": "Try splitting this meld here"
+    },
+    {
+      "type": "highlight",
+      "tileIds": [
+        "y1a",
+        "k1a",
+        "r1a",
+        "y3a",
+        "k3a",
+        "r3a"
+      ],
+      "label": "These tiles matter to the key restructuring"
+    },
+    {
+      "type": "groups",
+      "groups": [
+        [
+          "y1a",
+          "k1a",
+          "r1a"
+        ],
+        [
+          "y3a",
+          "k3a",
+          "r3a"
+        ]
+      ],
+      "label": "Try rebuilding the highlighted tiles into these melds"
+    }
+  ],
+  "proof": {
+    "buildVerified": true,
+    "independentSolverFoundSolution": true,
+    "rackOnlyShortcut": false,
+    "allStartMeldsLegal": true,
+    "hiddenSolutionLegal": true,
+    "exactTileMatch": true,
+    "directRackInsertions": 1,
+    "structuralMoves": 28,
+    "groupsTouched": 6,
+    "boardCoverage": 0.75
+  },
+  "metadata": {
+    "minValue": 1,
+    "maxValue": 11,
+    "distinctValues": 11,
+    "jokerCount": 1,
+    "startingSets": 4,
+    "startingRuns": 4,
+    "template": "verified-1",
+    "reflected": true,
+    "shift": -1,
+    "colorMap": {
+      "red": "black",
+      "blue": "yellow",
+      "black": "blue",
+      "yellow": "red"
+    },
+    "generatorVersion": 1,
+    "seed": "2026-12-06"
+  }
+}
